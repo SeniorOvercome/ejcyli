@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Välkommen till SSP Wallet",
+  "description": "Plånbok med dubbla signaturer för den decentraliserade världen.",
+  "get_started": "Kom igång!",
+  "restore_with_seed": "Återställ med seedfras",
+  "watch_guide": "Ny på SSP? Se guiden",
+  "help": {
+    "tooltip": "Hjälp och support",
+    "guide_desc": "Videoguider och handledningar",
+    "website": "Besök webbplatsen",
+    "website_desc": "Läs mer om SSP Wallet",
+    "support": "Få support",
+    "support_desc": "Kontakta vårt supportteam",
+    "privacy": "Integritetspolicy",
+    "privacy_desc": "Hur vi skyddar dina data",
+    "terms": "Användarvillkor",
+    "terms_desc": "Villkor"
+  }
+}

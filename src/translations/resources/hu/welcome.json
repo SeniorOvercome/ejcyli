@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Üdvözöljük az SSP tárcában",
+  "description": "Kettős aláírású tárca a decentralizált világ számára.",
+  "get_started": "Vágjunk bele!",
+  "restore_with_seed": "Visszaállítás visszaállítási kóddal",
+  "watch_guide": "Új az SSP-ben? Nézze meg az útmutatót",
+  "help": {
+    "tooltip": "Súgó és támogatás",
+    "guide_desc": "Oktatóvideók és útmutatók",
+    "website": "Weboldal megnyitása",
+    "website_desc": "Tudjon meg többet az SSP tárcáról",
+    "support": "Támogatás kérése",
+    "support_desc": "Lépjen kapcsolatba ügyfélszolgálatunkkal",
+    "privacy": "Adatvédelmi irányelvek",
+    "privacy_desc": "Hogyan védjük az adatait",
+    "terms": "Felhasználási feltételek",
+    "terms_desc": "Szerződési feltételek"
+  }
+}

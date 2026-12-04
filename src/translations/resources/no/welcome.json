@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Velkommen til SSP-lommeboken",
+  "description": "Lommebok med dobbel signatur for den desentraliserte verden.",
+  "get_started": "Kom i gang!",
+  "restore_with_seed": "Gjenopprett med frøsetning",
+  "watch_guide": "Ny i SSP? Se veiledningen",
+  "help": {
+    "tooltip": "Hjelp og kundestøtte",
+    "guide_desc": "Videoveiledninger og guider",
+    "website": "Besøk nettstedet",
+    "website_desc": "Les mer om SSP-lommeboken",
+    "support": "Få hjelp",
+    "support_desc": "Kontakt kundestøtteteamet vårt",
+    "privacy": "Personvernerklæring",
+    "privacy_desc": "Slik beskytter vi dataene dine",
+    "terms": "Tjenestevilkår",
+    "terms_desc": "Vilkår og betingelser"
+  }
+}

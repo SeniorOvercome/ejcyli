@@ -1,0 +1,21 @@
+{
+  "title": "Något gick fel",
+  "subtitle": "Programmet stötte på ett oväntat fel. Oroa dig inte, dina data är säkra.",
+  "restart_button": "Ladda om SSP Wallet",
+  "copy_button": "Kopiera felinformation",
+  "copy_success": "Felinformationen har kopierats till urklipp",
+  "help_title": "Hjälp oss att förbättra SSP Wallet",
+  "report_via": "Rapportera felet via:",
+  "support": "Supportärende på sspwallet.io",
+  "discord": "Discord-gemenskapen",
+  "github": "GitHub-ärenden",
+  "include_title": "Ta med:",
+  "include_steps": "Steg för att återskapa felet",
+  "include_context": "Vad du gjorde när detta hände",
+  "include_details": "Felinformationen som du kopierade ovan",
+  "technical_details": "Teknisk information",
+  "error_type": "Feltyp:",
+  "error_message": "Meddelande:",
+  "stack_trace": "Stackspårning:",
+  "component_stack": "Komponentstack:"
+}

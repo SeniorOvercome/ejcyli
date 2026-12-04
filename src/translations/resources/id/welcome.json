@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Selamat Datang di SSP Wallet",
+  "description": "Dompet tanda tangan ganda untuk dunia terdesentralisasi.",
+  "get_started": "Memulai!",
+  "restore_with_seed": "Pulihkan dengan Seed",
+  "watch_guide": "Baru mengenal SSP? Tonton panduannya",
+  "help": {
+    "tooltip": "Bantuan & Dukungan",
+    "guide_desc": "Video tutorial dan panduan",
+    "website": "Kunjungi Situs Web",
+    "website_desc": "Pelajari lebih lanjut tentang SSP Wallet",
+    "support": "Dapatkan Dukungan",
+    "support_desc": "Hubungi tim dukungan kami",
+    "privacy": "Kebijakan Privasi",
+    "privacy_desc": "Bagaimana kami melindungi data Anda",
+    "terms": "Ketentuan Layanan",
+    "terms_desc": "Syarat dan ketentuan"
+  }
+}

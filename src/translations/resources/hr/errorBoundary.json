@@ -1,0 +1,21 @@
+{
+  "title": "Nešto je pošlo po krivu",
+  "subtitle": "Aplikacija je naišla na neočekivanu pogrešku. Ne brinite, vaši su podaci sigurni.",
+  "restart_button": "Ponovno učitaj SSP Wallet",
+  "copy_button": "Kopiraj pojedinosti pogreške",
+  "copy_success": "Pojedinosti pogreške kopirane su u međuspremnik",
+  "help_title": "Pomozite nam poboljšati SSP Wallet",
+  "report_via": "Prijavite ovu pogrešku putem:",
+  "support": "Zahtjev za podršku na sspwallet.io",
+  "discord": "Discord zajednica",
+  "github": "GitHub issues",
+  "include_title": "Navedite:",
+  "include_steps": "Korake za reproduciranje pogreške",
+  "include_context": "Što ste radili kada se to dogodilo",
+  "include_details": "Kopirane pojedinosti pogreške odozgo",
+  "technical_details": "Tehničke pojedinosti",
+  "error_type": "Vrsta pogreške:",
+  "error_message": "Poruka:",
+  "stack_trace": "Stack trace:",
+  "component_stack": "Stog komponenti:"
+}

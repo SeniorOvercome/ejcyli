@@ -1,0 +1,19 @@
+{
+  "welcome_to": "SSPウォレットへようこそ",
+  "description": "分散型世界のための二重署名ウォレット。",
+  "get_started": "始めましょう!",
+  "restore_with_seed": "シードで復元",
+  "watch_guide": "SSPは初めてですか？ガイドを見る",
+  "help": {
+    "tooltip": "ヘルプとサポート",
+    "guide_desc": "動画チュートリアルとガイド",
+    "website": "ウェブサイトにアクセス",
+    "website_desc": "SSPウォレットについて詳しく見る",
+    "support": "サポートを受ける",
+    "support_desc": "サポートチームに問い合わせる",
+    "privacy": "プライバシーポリシー",
+    "privacy_desc": "データの保護方法",
+    "terms": "利用規約",
+    "terms_desc": "利用条件"
+  }
+}

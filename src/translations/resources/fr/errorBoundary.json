@@ -1,0 +1,21 @@
+{
+  "title": "Une erreur s'est produite",
+  "subtitle": "L'application a rencontré une erreur inattendue. Rassurez-vous, vos données sont en sécurité.",
+  "restart_button": "Recharger le portefeuille SSP",
+  "copy_button": "Copier les détails de l'erreur",
+  "copy_success": "Détails de l'erreur copiés dans le presse-papiers",
+  "help_title": "Aidez-nous à améliorer le portefeuille SSP",
+  "report_via": "Signalez cette erreur via :",
+  "support": "Ticket d'assistance sur sspwallet.io",
+  "discord": "Communauté Discord",
+  "github": "Issues GitHub",
+  "include_title": "Veuillez inclure :",
+  "include_steps": "Les étapes pour reproduire l'erreur",
+  "include_context": "Ce que vous faisiez lorsque l'erreur s'est produite",
+  "include_details": "Les détails de l'erreur copiés ci-dessus",
+  "technical_details": "Détails techniques",
+  "error_type": "Type d'erreur :",
+  "error_message": "Message :",
+  "stack_trace": "Trace de la pile :",
+  "component_stack": "Pile des composants :"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Algo correu mal",
+  "subtitle": "A aplicação encontrou um erro inesperado. Não se preocupe, os seus dados estão seguros.",
+  "restart_button": "Recarregar SSP Wallet",
+  "copy_button": "Copiar detalhes do erro",
+  "copy_success": "Detalhes do erro copiados para a área de transferência",
+  "help_title": "Ajude-nos a melhorar a SSP Wallet",
+  "report_via": "Comunique este erro através de:",
+  "support": "Pedido de suporte em sspwallet.io",
+  "discord": "Comunidade Discord",
+  "github": "Issues no GitHub",
+  "include_title": "Inclua:",
+  "include_steps": "Passos para reproduzir o erro",
+  "include_context": "O que estava a fazer quando isto aconteceu",
+  "include_details": "Os detalhes do erro copiados acima",
+  "technical_details": "Detalhes técnicos",
+  "error_type": "Tipo de erro:",
+  "error_message": "Mensagem:",
+  "stack_trace": "Stack trace:",
+  "component_stack": "Pilha de componentes:"
+}

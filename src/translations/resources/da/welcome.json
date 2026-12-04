@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Velkommen til SSP Wallet",
+  "description": "Wallet med dobbelt signatur til den decentraliserede verden.",
+  "get_started": "Kom i gang!",
+  "restore_with_seed": "Gendan med seed-frase",
+  "watch_guide": "Ny i SSP? Se vejledningen",
+  "help": {
+    "tooltip": "Hjælp og support",
+    "guide_desc": "Videovejledninger og guides",
+    "website": "Besøg webstedet",
+    "website_desc": "Læs mere om SSP Wallet",
+    "support": "Få support",
+    "support_desc": "Kontakt vores supportteam",
+    "privacy": "Privatlivspolitik",
+    "privacy_desc": "Sådan beskytter vi dine data",
+    "terms": "Servicevilkår",
+    "terms_desc": "Vilkår og betingelser"
+  }
+}

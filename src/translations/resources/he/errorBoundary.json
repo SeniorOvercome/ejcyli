@@ -1,0 +1,21 @@
+{
+  "title": "משהו השתבש",
+  "subtitle": "האפליקציה נתקלה בשגיאה בלתי צפויה. אל דאגה, הנתונים שלך בטוחים.",
+  "restart_button": "טען מחדש את ארנק SSP",
+  "copy_button": "העתק את פרטי השגיאה",
+  "copy_success": "פרטי השגיאה הועתקו ללוח",
+  "help_title": "עזור לנו לשפר את ארנק SSP",
+  "report_via": "דווח על השגיאה באמצעות:",
+  "support": "פנייה לתמיכה ב-sspwallet.io",
+  "discord": "קהילת Discord",
+  "github": "GitHub issues",
+  "include_title": "אנא כלול:",
+  "include_steps": "את השלבים לשחזור השגיאה",
+  "include_context": "מה עשית כשזה קרה",
+  "include_details": "את פרטי השגיאה שהועתקו מלמעלה",
+  "technical_details": "פרטים טכניים",
+  "error_type": "סוג השגיאה:",
+  "error_message": "הודעה:",
+  "stack_trace": "Stack Trace:",
+  "component_stack": "Component Stack:"
+}

@@ -1,0 +1,9 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+.asset-box-chain-name {
+  float: 'left';
+  text-align: left;
+  width: min(200px, calc(100vw - 220px));
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

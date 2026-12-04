@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Vítejte v SSP Peněžence",
+  "description": "Peněženka s dvojím podpisem pro decentralizovaný svět.",
+  "get_started": "Pojďme Začít!",
+  "restore_with_seed": "Obnovit se Seed Frází",
+  "watch_guide": "Jste v SSP nováčkem? Spusťte průvodce",
+  "help": {
+    "tooltip": "Nápověda & Podpora",
+    "guide_desc": "Video tutoriály a návody",
+    "website": "Navštivte webové stránky",
+    "website_desc": "Zjistěte více o SSP Peněžence",
+    "support": "Podpora",
+    "support_desc": "Kontaktujte náš tým podpory",
+    "privacy": "Zásady ochrany osobních údajů",
+    "privacy_desc": "Jak chráníme vaše údaje",
+    "terms": "Podmínky služby",
+    "terms_desc": "Smluvní podmínky"
+  }
+}

@@ -1,0 +1,9 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+.headerbar {
+  margin: auto;
+  width: calc(100% - 2rem);
+  /* Size to content, never a fixed clip height: a title that wraps to two
+     lines (e.g. "Import Wallet Seed Phrase" at narrow panel widths) must grow
+     the bar so it never spills over the divider / progress bar below it. */
+  min-height: 30px;
+}

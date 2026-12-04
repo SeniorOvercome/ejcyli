@@ -1,0 +1,14 @@
+/* 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh */
+/* Home per-chain Activity sub-tab — rows are the shared ActivityRow
+   component (.arow-*); the list container lives in index.css (.feed-list). */
+
+/* Pending-approval rows render as their own list above the history feed. */
+.transactions-pending-list {
+  margin-bottom: 12px;
+}
+
+.transactions-actions {
+  display: flex;
+  justify-content: center;
+  margin: 16px 0 8px;
+}

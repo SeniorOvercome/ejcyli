@@ -1,0 +1,21 @@
+{
+  "title": "May nangyaring mali",
+  "subtitle": "Nagkaroon ng hindi inaasahang error ang application. Huwag mag-alala, ligtas ang iyong data.",
+  "restart_button": "I-reload ang SSP Wallet",
+  "copy_button": "Kopyahin ang Detalye ng Error",
+  "copy_success": "Nakopya sa clipboard ang detalye ng error",
+  "help_title": "Tulungan kaming pagbutihin ang SSP Wallet",
+  "report_via": "I-report ang error na ito sa pamamagitan ng:",
+  "support": "Support ticket sa sspwallet.io",
+  "discord": "Discord community",
+  "github": "GitHub issues",
+  "include_title": "Pakisama ang:",
+  "include_steps": "Mga hakbang para maulit ang error",
+  "include_context": "Ano ang ginagawa mo nang mangyari ito",
+  "include_details": "Ang nakopyang detalye ng error mula sa itaas",
+  "technical_details": "Mga Teknikal na Detalye",
+  "error_type": "Uri ng Error:",
+  "error_message": "Mensahe:",
+  "stack_trace": "Stack Trace:",
+  "component_stack": "Component Stack:"
+}

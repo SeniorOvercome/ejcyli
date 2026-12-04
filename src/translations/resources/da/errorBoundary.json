@@ -1,0 +1,21 @@
+{
+  "title": "Noget gik galt",
+  "subtitle": "Programmet stødte på en uventet fejl. Bare rolig, dine data er sikre.",
+  "restart_button": "Genindlæs SSP Wallet",
+  "copy_button": "Kopiér fejldetaljer",
+  "copy_success": "Fejldetaljer kopieret til udklipsholder",
+  "help_title": "Hjælp os med at forbedre SSP Wallet",
+  "report_via": "Rapportér denne fejl via:",
+  "support": "Supportsag på sspwallet.io",
+  "discord": "Discord-fællesskab",
+  "github": "GitHub issues",
+  "include_title": "Medtag venligst:",
+  "include_steps": "Trin til at genskabe fejlen",
+  "include_context": "Hvad du lavede, da det skete",
+  "include_details": "De kopierede fejldetaljer fra ovenfor",
+  "technical_details": "Tekniske detaljer",
+  "error_type": "Fejltype:",
+  "error_message": "Besked:",
+  "stack_trace": "Stack trace:",
+  "component_stack": "Komponentstak:"
+}

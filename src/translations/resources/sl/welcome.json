@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Dobrodošli v SSP denarnici",
+  "description": "Denarnica z dvojnim podpisom za decentralizirani svet.",
+  "get_started": "Začnite!",
+  "restore_with_seed": "Obnovi s semensko frazo",
+  "watch_guide": "Ste novi v SSP? Oglejte si vodnik",
+  "help": {
+    "tooltip": "Pomoč in podpora",
+    "guide_desc": "Video vodniki in navodila",
+    "website": "Obišči spletno stran",
+    "website_desc": "Več o SSP denarnici",
+    "support": "Pridobi podporo",
+    "support_desc": "Obrnite se na našo ekipo za podporo",
+    "privacy": "Pravilnik o zasebnosti",
+    "privacy_desc": "Kako varujemo vaše podatke",
+    "terms": "Pogoji storitve",
+    "terms_desc": "Pogoji in določila"
+  }
+}

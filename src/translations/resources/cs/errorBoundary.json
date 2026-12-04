@@ -1,0 +1,21 @@
+{
+  "title": "Něco se pokazilo",
+  "subtitle": "V aplikaci došlo k neočekávané chybě. Neobávejte se, vaše data jsou v bezpečí.",
+  "restart_button": "Znovu načíst SSP Peněženku",
+  "copy_button": "Kopírovat podrobnosti o chybě",
+  "copy_success": "Podrobnosti o chybě zkopírovány do schránky",
+  "help_title": "Pomozte nám zlepšit SSP Peněženku",
+  "report_via": "Nahlásit tuto chybu přes:",
+  "support": "Tiket podpory na sspwallet.io",
+  "discord": "Discord komunita",
+  "github": "Hlášení chyb na GitHubu",
+  "include_title": "Prosím uveďte:",
+  "include_steps": "Kroky k reprodukci chyby",
+  "include_context": "Co jste dělali, když se to stalo",
+  "include_details": "Zkopírované detaily o chybě výše",
+  "technical_details": "Technické detaily",
+  "error_type": "Typ chyby:",
+  "error_message": "Zpráva:",
+  "stack_trace": "Výpis zásobníku:",
+  "component_stack": "Zásobník komponent:"
+}

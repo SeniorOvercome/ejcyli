@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Bine ai venit în SSP Wallet",
+  "description": "Portofel cu semnătură dublă pentru o lume descentralizată.",
+  "get_started": "Începe acum!",
+  "restore_with_seed": "Restaurează cu Seed",
+  "watch_guide": "Nou în SSP? Urmărește ghidul",
+  "help": {
+    "tooltip": "Ajutor și asistență",
+    "guide_desc": "Tutoriale video și ghiduri",
+    "website": "Vizitează site-ul",
+    "website_desc": "Află mai multe despre SSP Wallet",
+    "support": "Obține asistență",
+    "support_desc": "Contactează echipa noastră de asistență",
+    "privacy": "Politica de confidențialitate",
+    "privacy_desc": "Cum îți protejăm datele",
+    "terms": "Termenii și condițiile",
+    "terms_desc": "Termeni și condiții"
+  }
+}

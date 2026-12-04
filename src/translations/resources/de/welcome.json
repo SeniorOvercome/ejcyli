@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Willkommen in der SSP Wallet",
+  "description": "Die Doppelsignatur-Wallet für die dezentralisierte Welt.",
+  "get_started": "Los geht's!",
+  "restore_with_seed": "Wiederherstellen mit Wiederherstellungsschlüssel",
+  "watch_guide": "Neu bei SSP? Anleitung ansehen",
+  "help": {
+    "tooltip": "Hilfe & Support",
+    "guide_desc": "Video-Tutorials und Anleitungen",
+    "website": "Website besuchen",
+    "website_desc": "Mehr über die SSP Wallet erfahren",
+    "support": "Support erhalten",
+    "support_desc": "Kontaktieren Sie unser Support-Team",
+    "privacy": "Datenschutzerklärung",
+    "privacy_desc": "Wie wir Ihre Daten schützen",
+    "terms": "Nutzungsbedingungen",
+    "terms_desc": "Allgemeine Geschäftsbedingungen"
+  }
+}

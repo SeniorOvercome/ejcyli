@@ -1,0 +1,21 @@
+{
+  "title": "Coś poszło nie tak",
+  "subtitle": "W aplikacji wystąpił nieoczekiwany błąd. Nie martw się, Twoje dane są bezpieczne.",
+  "restart_button": "Załaduj ponownie SSP Wallet",
+  "copy_button": "Skopiuj szczegóły błędu",
+  "copy_success": "Szczegóły błędu skopiowano do schowka",
+  "help_title": "Pomóż nam ulepszyć SSP Wallet",
+  "report_via": "Zgłoś ten błąd przez:",
+  "support": "Zgłoszenie do pomocy technicznej na sspwallet.io",
+  "discord": "Społeczność Discord",
+  "github": "Zgłoszenia (issues) na GitHubie",
+  "include_title": "Dołącz:",
+  "include_steps": "Kroki pozwalające odtworzyć błąd",
+  "include_context": "Co robiłeś, gdy to się stało",
+  "include_details": "Skopiowane powyżej szczegóły błędu",
+  "technical_details": "Szczegóły techniczne",
+  "error_type": "Typ błędu:",
+  "error_message": "Komunikat:",
+  "stack_trace": "Ślad stosu:",
+  "component_stack": "Stos komponentów:"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Iets het verkeerd geloop",
+  "subtitle": "Die toepassing het 'n onverwagte fout teëgekom. Moenie bekommerd wees nie, jou data is veilig.",
+  "restart_button": "Herlaai SSP Beursie",
+  "copy_button": "Kopieer Foutbesonderhede",
+  "copy_success": "Foutbesonderhede na knipbord gekopieer",
+  "help_title": "Help ons om SSP Beursie te verbeter",
+  "report_via": "Rapporteer hierdie fout via:",
+  "support": "Ondersteuningskaartjie by sspwallet.io",
+  "discord": "Discord-gemeenskap",
+  "github": "GitHub issues",
+  "include_title": "Sluit asseblief in:",
+  "include_steps": "Stappe om die fout te herhaal",
+  "include_context": "Wat jy gedoen het toe dit gebeur het",
+  "include_details": "Gekopieerde foutbesonderhede van hierbo",
+  "technical_details": "Tegniese Besonderhede",
+  "error_type": "Fouttipe:",
+  "error_message": "Boodskap:",
+  "stack_trace": "Stapelspoor:",
+  "component_stack": "Komponentstapel:"
+}

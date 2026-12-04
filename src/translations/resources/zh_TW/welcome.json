@@ -1,0 +1,19 @@
+{
+  "welcome_to": "歡迎使用 SSP 錢包",
+  "description": "為去中心化世界設計的雙簽名錢包。",
+  "get_started": "開始使用！",
+  "restore_with_seed": "使用種子還原",
+  "watch_guide": "初次使用 SSP？觀看指南",
+  "help": {
+    "tooltip": "說明與支援",
+    "guide_desc": "影片教學與指南",
+    "website": "造訪網站",
+    "website_desc": "進一步了解 SSP 錢包",
+    "support": "取得支援",
+    "support_desc": "聯絡我們的支援團隊",
+    "privacy": "隱私權政策",
+    "privacy_desc": "我們如何保護您的資料",
+    "terms": "服務條款",
+    "terms_desc": "條款與條件"
+  }
+}

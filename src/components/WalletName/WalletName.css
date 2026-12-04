@@ -1,0 +1,112 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+.wallet-name {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  position: relative;
+  width: 100%;
+  cursor: pointer;
+}
+
+.wallet-name-text {
+  font-family: inherit;
+  cursor: pointer;
+  user-select: none;
+  flex: 1;
+  overflow: hidden;
+  white-space: nowrap;
+  min-width: 0; /* Allow flex item to shrink */
+}
+
+.wallet-name-edit-icon {
+  color: #78716c; /* text-tertiary (warm stone) */
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  opacity: 0.7;
+  padding: 2px;
+  border-radius: 2px;
+  flex-shrink: 0; /* Prevent icon from being squished */
+}
+
+.wallet-name-edit-icon:hover {
+  color: #fbbf24;
+  opacity: 1;
+  background-color: rgba(245, 158, 11, 0.12);
+}
+
+.wallet-name-edit {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 250px;
+  min-width: 150px;
+}
+
+.wallet-name-edit .ant-input {
+  font-size: 13px;
+  border-color: #f59e0b; /* amber focus ring — matches :focus-visible standard */
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+}
+
+.wallet-name-edit .ant-input:focus {
+  border-color: #f59e0b;
+  box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.25);
+}
+
+.wallet-name-actions {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.wallet-name-save {
+  color: #22c55e;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 2px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.wallet-name-save:hover {
+  color: #22c55e;
+  background-color: rgba(34, 197, 94, 0.12);
+}
+
+.wallet-name-cancel {
+  color: #ef4444;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 2px;
+  border-radius: 2px;
+  transition: all 0.2s ease;
+}
+
+.wallet-name-cancel:hover {
+  color: #dc2626;
+  background-color: rgba(239, 68, 68, 0.12);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .wallet-name-edit {
+    max-width: 200px;
+    min-width: 120px;
+  }
+
+  .wallet-name-edit .ant-input {
+    font-size: 12px;
+  }
+}
+
+/* Honour the OS reduce-motion preference, like the rest of the app's
+ * stylesheets. Scoped to this file's own animated selectors rather than a
+ * global override, which would also freeze antd's loading spinners. */
+@media (prefers-reduced-motion: reduce) {
+  .wallet-name-edit-icon,
+  .wallet-name-save,
+  .wallet-name-cancel {
+    transition: none;
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Maligayang pagdating sa SSP Wallet",
+  "description": "Dual signature wallet para sa desentralisadong mundo.",
+  "get_started": "Magsimula!",
+  "restore_with_seed": "Mag-restore gamit ang Seed",
+  "watch_guide": "Bago sa SSP? Panoorin ang gabay",
+  "help": {
+    "tooltip": "Tulong at Support",
+    "guide_desc": "Mga video tutorial at gabay",
+    "website": "Bisitahin ang Website",
+    "website_desc": "Alamin pa ang tungkol sa SSP Wallet",
+    "support": "Humingi ng Support",
+    "support_desc": "Makipag-ugnayan sa aming support team",
+    "privacy": "Privacy Policy",
+    "privacy_desc": "Paano namin pinoprotektahan ang iyong data",
+    "terms": "Terms of Service",
+    "terms_desc": "Mga tuntunin at kondisyon"
+  }
+}

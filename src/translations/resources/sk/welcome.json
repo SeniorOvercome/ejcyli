@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Vitajte v SSP Wallet",
+  "description": "Peňaženka s dvojitým podpisom pre decentralizovaný svet.",
+  "get_started": "Začať!",
+  "restore_with_seed": "Obnoviť pomocou seed frázy",
+  "watch_guide": "Ste v SSP nový? Pozrite si návod",
+  "help": {
+    "tooltip": "Pomoc a podpora",
+    "guide_desc": "Video návody a príručky",
+    "website": "Navštíviť webovú stránku",
+    "website_desc": "Zistite viac o SSP Wallet",
+    "support": "Získať podporu",
+    "support_desc": "Kontaktujte náš tím podpory",
+    "privacy": "Zásady ochrany osobných údajov",
+    "privacy_desc": "Ako chránime vaše údaje",
+    "terms": "Podmienky používania",
+    "terms_desc": "Obchodné podmienky"
+  }
+}

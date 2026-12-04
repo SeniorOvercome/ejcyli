@@ -1,0 +1,21 @@
+{
+  "title": "Noe gikk galt",
+  "subtitle": "Programmet støtte på en uventet feil. Ikke bekymre deg, dataene dine er trygge.",
+  "restart_button": "Last inn SSP-lommeboken på nytt",
+  "copy_button": "Kopier feildetaljer",
+  "copy_success": "Feildetaljer kopiert til utklippstavlen",
+  "help_title": "Hjelp oss med å forbedre SSP-lommeboken",
+  "report_via": "Rapporter denne feilen via:",
+  "support": "Kundestøttesak på sspwallet.io",
+  "discord": "Discord-fellesskapet",
+  "github": "GitHub-saker",
+  "include_title": "Ta med:",
+  "include_steps": "Fremgangsmåte for å gjenskape feilen",
+  "include_context": "Hva du holdt på med da dette skjedde",
+  "include_details": "Feildetaljene du kopierte ovenfor",
+  "technical_details": "Tekniske detaljer",
+  "error_type": "Feiltype:",
+  "error_message": "Melding:",
+  "stack_trace": "Stakksporing:",
+  "component_stack": "Komponentstakk:"
+}

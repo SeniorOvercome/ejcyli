@@ -1,0 +1,21 @@
+{
+  "title": "Sesuatu tidak kena",
+  "subtitle": "Aplikasi mengalami ralat yang tidak dijangka. Jangan risau, data anda selamat.",
+  "restart_button": "Muat Semula SSP Wallet",
+  "copy_button": "Salin Butiran Ralat",
+  "copy_success": "Butiran ralat disalin ke papan keratan",
+  "help_title": "Bantu kami menambah baik SSP Wallet",
+  "report_via": "Laporkan ralat ini melalui:",
+  "support": "Tiket sokongan di sspwallet.io",
+  "discord": "Komuniti Discord",
+  "github": "Isu GitHub",
+  "include_title": "Sila sertakan:",
+  "include_steps": "Langkah untuk menghasilkan semula ralat",
+  "include_context": "Apa yang anda lakukan semasa ini berlaku",
+  "include_details": "Butiran ralat yang disalin dari atas",
+  "technical_details": "Butiran Teknikal",
+  "error_type": "Jenis Ralat:",
+  "error_message": "Mesej:",
+  "stack_trace": "Surihan Tindanan:",
+  "component_stack": "Tindanan Komponen:"
+}

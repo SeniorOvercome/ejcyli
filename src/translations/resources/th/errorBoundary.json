@@ -1,0 +1,21 @@
+{
+  "title": "เกิดข้อผิดพลาด",
+  "subtitle": "แอปพลิเคชันพบข้อผิดพลาดที่ไม่คาดคิด ไม่ต้องกังวล ข้อมูลของคุณปลอดภัย",
+  "restart_button": "โหลด SSP Wallet ใหม่",
+  "copy_button": "คัดลอกรายละเอียดข้อผิดพลาด",
+  "copy_success": "คัดลอกรายละเอียดข้อผิดพลาดไปยังคลิปบอร์ดแล้ว",
+  "help_title": "ช่วยเราปรับปรุง SSP Wallet",
+  "report_via": "รายงานข้อผิดพลาดนี้ผ่าน:",
+  "support": "ตั๋วสนับสนุนที่ sspwallet.io",
+  "discord": "ชุมชน Discord",
+  "github": "GitHub issues",
+  "include_title": "โปรดระบุ:",
+  "include_steps": "ขั้นตอนในการทำให้เกิดข้อผิดพลาดซ้ำ",
+  "include_context": "สิ่งที่คุณกำลังทำอยู่เมื่อเกิดเหตุการณ์นี้",
+  "include_details": "รายละเอียดข้อผิดพลาดที่คัดลอกจากด้านบน",
+  "technical_details": "รายละเอียดทางเทคนิค",
+  "error_type": "ประเภทข้อผิดพลาด:",
+  "error_message": "ข้อความ:",
+  "stack_trace": "Stack Trace:",
+  "component_stack": "Component Stack:"
+}

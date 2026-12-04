@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Bienvenido a la Cartera SSP",
+  "description": "Cartera de doble firma para el mundo descentralizado.",
+  "get_started": "¡Empezar!",
+  "restore_with_seed": "Restaurar con Semilla",
+  "watch_guide": "¿Es nuevo en SSP? Vea la guía",
+  "help": {
+    "tooltip": "Ayuda y soporte",
+    "guide_desc": "Videotutoriales y guías",
+    "website": "Visitar sitio web",
+    "website_desc": "Más información sobre la Cartera SSP",
+    "support": "Obtener soporte",
+    "support_desc": "Contacte con nuestro equipo de soporte",
+    "privacy": "Política de privacidad",
+    "privacy_desc": "Cómo protegemos sus datos",
+    "terms": "Términos de servicio",
+    "terms_desc": "Términos y condiciones"
+  }
+}

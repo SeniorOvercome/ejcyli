@@ -1,0 +1,166 @@
+/* 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh */
+.swap-area {
+  /* Shell rhythm: horizontal padding comes from #root (16px scale) —
+     the page adds only vertical spacing. */
+  margin: 8px 0 16px;
+}
+
+.swap-box-row {
+  border-radius: 12px; /* 12-radius cards (shell language) */
+  padding: 16px;
+  margin-bottom: 2px;
+}
+
+.swap-box-row-title {
+  font-size: 16px;
+  text-align: left;
+}
+
+.swap-box-row-input {
+  font-size: 16px;
+  font-weight: 600;
+  text-align: left;
+  width: 100%;
+}
+
+.swap-box-row-input .ant-input-number-input-wrap input {
+  padding-right: 0 !important;
+  padding-left: 0 !important;
+}
+
+.swap-box-row-input-number {
+  font-size: 24px;
+  text-align: left;
+  margin: 0;
+  width: 100%;
+}
+
+.swap-box-row-input-number input {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.swap-box-row-crypto-selection {
+  position: relative;
+}
+
+.swap-box-row-crypto-selection-button-container {
+  position: absolute;
+  right: 0;
+}
+
+.swap-box-row-crypto-selection-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.swap-box-row-chain-info-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 4px;
+  font-size: 12px;
+  margin-right: 4px;
+}
+
+.swap-box-row-sub-title {
+  font-size: 12px;
+  text-align: left;
+}
+
+.swap-box-row-sub-selection {
+  font-size: 12px;
+  text-align: right;
+  position: absolute;
+  right: 0;
+  margin-top: -5px;
+}
+
+.sub-row {
+  padding-bottom: 10px;
+  padding-top: 10px;
+}
+
+.margin-top-12 {
+  margin-top: 12px;
+}
+
+.no-border-top {
+  border-top-left-radius: 0;
+  border-top-right-radius: 0;
+}
+
+.no-border-bottom {
+  border-bottom-left-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.rate-value {
+  text-align: left;
+  width: 100%;
+  opacity: 0.5;
+  font-size: 12px;
+  margin-top: 4px;
+}
+
+.swap-switch-container {
+  position: absolute;
+  top: -2px;
+  right: 0px;
+}
+
+.swap-switch-button {
+  width: 25px;
+  height: 25px;
+  padding: 0; /* default button padding squeezed the icon out of the 25px box */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Advanced-options toggle: bare icon button with the shared focus ring */
+.swap-advanced-toggle {
+  background: none;
+  border: none;
+  padding: 0;
+  margin: 0;
+  color: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+
+.swap-advanced-toggle:focus-visible {
+  outline: 2px solid var(--ssp-focus);
+  outline-offset: 1px;
+}
+
+/*
+ * Terms-of-service link in the swap footer. It previously carried
+ * `color: inherit; text-decoration: none`, which made the only link on the
+ * screen — the terms the user agrees to by swapping — visually identical to the
+ * caption beside it. colorLink from the theme, plus an underline, so the
+ * affordance does not rest on colour alone.
+ */
+.swap-tos-link {
+  color: var(--ssp-color-link);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.swap-tos-link:hover,
+.swap-tos-link:focus-visible {
+  text-decoration-thickness: 2px;
+}
+
+.swap-tos-link:focus-visible {
+  outline: 2px solid var(--ssp-focus);
+  outline-offset: 2px;
+  border-radius: 2px;
+}

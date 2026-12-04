@@ -1,0 +1,21 @@
+{
+  "title": "حدث خطأ ما",
+  "subtitle": "واجه التطبيق خطأً غير متوقع. لا تقلق، بياناتك آمنة.",
+  "restart_button": "إعادة تحميل محفظة SSP",
+  "copy_button": "نسخ تفاصيل الخطأ",
+  "copy_success": "تم نسخ تفاصيل الخطأ إلى الحافظة",
+  "help_title": "ساعدنا في تحسين محفظة SSP",
+  "report_via": "أبلغ عن هذا الخطأ عبر:",
+  "support": "تذكرة دعم على sspwallet.io",
+  "discord": "مجتمع Discord",
+  "github": "مشكلات GitHub",
+  "include_title": "يرجى تضمين:",
+  "include_steps": "خطوات إعادة إنتاج الخطأ",
+  "include_context": "ما كنت تفعله عند حدوث ذلك",
+  "include_details": "تفاصيل الخطأ المنسوخة أعلاه",
+  "technical_details": "التفاصيل التقنية",
+  "error_type": "نوع الخطأ:",
+  "error_message": "الرسالة:",
+  "stack_trace": "تتبع المكدس:",
+  "component_stack": "مكدس المكونات:"
+}

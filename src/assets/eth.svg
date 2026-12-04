@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 128 128">
+  <!-- Generator: Adobe Illustrator 29.4.0, SVG Export Plug-In . SVG Version: 2.1.0 Build 152)  -->
+  <defs>
+    <style>
+      .st0, .st1, .st2 {
+        fill: #fff;
+      }
+
+      .st1 {
+        fill-opacity: .2;
+      }
+
+      .st2 {
+        fill-opacity: .6;
+      }
+
+      .st3 {
+        fill: #627eea;
+      }
+    </style>
+  </defs>
+  <circle class="st3" cx="64" cy="64" r="64"/>
+  <g>
+    <path class="st2" d="M64,16v35.5l30,13.4-30-48.9Z"/>
+    <path class="st0" d="M64,16l-30,48.9,30-13.4V16Z"/>
+    <path class="st2" d="M64,87.9v24.1l30-41.5-30,17.4Z"/>
+    <path class="st0" d="M64,112v-24.1l-30-17.4,30,41.5Z"/>
+    <path class="st1" d="M64,82.3l30-17.4-30-13.4v30.8Z"/>
+    <path class="st2" d="M34,64.9l30,17.4v-30.8l-30,13.4Z"/>
+  </g>
+</svg>

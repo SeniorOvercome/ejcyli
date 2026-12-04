@@ -1,0 +1,21 @@
+{
+  "title": "Hiba történt",
+  "subtitle": "Az alkalmazás váratlan hibába ütközött. Ne aggódjon, az adatai biztonságban vannak.",
+  "restart_button": "SSP tárca újratöltése",
+  "copy_button": "Hiba részleteinek másolása",
+  "copy_success": "A hiba részletei vágólapra másolva",
+  "help_title": "Segítsen jobbá tenni az SSP tárcát",
+  "report_via": "Jelentse ezt a hibát itt:",
+  "support": "Támogatási jegy az sspwallet.io oldalon",
+  "discord": "Discord közösség",
+  "github": "GitHub issues",
+  "include_title": "Kérjük, adja meg:",
+  "include_steps": "A hiba előidézésének lépéseit",
+  "include_context": "Mit csinált, amikor a hiba történt",
+  "include_details": "A fent kimásolt hibarészleteket",
+  "technical_details": "Technikai részletek",
+  "error_type": "Hiba típusa:",
+  "error_message": "Üzenet:",
+  "stack_trace": "Veremkövetés:",
+  "component_stack": "Komponensverem:"
+}

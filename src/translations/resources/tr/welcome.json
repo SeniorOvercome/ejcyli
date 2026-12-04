@@ -1,0 +1,19 @@
+{
+  "welcome_to": "SSP Cüzdan'a Hoş Geldiniz",
+  "description": "Merkezi olmayan dünya için çift imzalı cüzdan.",
+  "get_started": "Başlayın!",
+  "restore_with_seed": "Seed ile Geri Yükle",
+  "watch_guide": "SSP'de yeni misiniz? Rehberi izleyin",
+  "help": {
+    "tooltip": "Yardım ve Destek",
+    "guide_desc": "Video eğitimleri ve rehberler",
+    "website": "Web Sitesini Ziyaret Et",
+    "website_desc": "SSP Cüzdan hakkında daha fazla bilgi edinin",
+    "support": "Destek Alın",
+    "support_desc": "Destek ekibimizle iletişime geçin",
+    "privacy": "Gizlilik Politikası",
+    "privacy_desc": "Verilerinizi nasıl koruyoruz",
+    "terms": "Hizmet Şartları",
+    "terms_desc": "Şartlar ve koşullar"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Bienvenue dans le portefeuille SSP",
+  "description": "Portefeuille à double signature pour le monde décentralisé.",
+  "get_started": "Commençons !",
+  "restore_with_seed": "Restaurer avec la graine",
+  "watch_guide": "Nouveau sur SSP ? Regardez le guide",
+  "help": {
+    "tooltip": "Aide et assistance",
+    "guide_desc": "Tutoriels vidéo et guides",
+    "website": "Visiter le site web",
+    "website_desc": "En savoir plus sur le portefeuille SSP",
+    "support": "Obtenir de l'aide",
+    "support_desc": "Contactez notre équipe d'assistance",
+    "privacy": "Politique de confidentialité",
+    "privacy_desc": "Comment nous protégeons vos données",
+    "terms": "Conditions d'utilisation",
+    "terms_desc": "Conditions générales"
+  }
+}

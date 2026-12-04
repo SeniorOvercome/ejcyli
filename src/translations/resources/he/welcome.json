@@ -1,0 +1,19 @@
+{
+  "welcome_to": "ברוכים הבאים לארנק SSP",
+  "description": "ארנק עם חתימה כפולה לעולם המבוזר.",
+  "get_started": "בואו נתחיל!",
+  "restore_with_seed": "שחזר עם זרע",
+  "watch_guide": "חדש ב-SSP? צפה במדריך",
+  "help": {
+    "tooltip": "עזרה ותמיכה",
+    "guide_desc": "מדריכי וידאו והדרכות",
+    "website": "בקר באתר",
+    "website_desc": "למד עוד על ארנק SSP",
+    "support": "קבל תמיכה",
+    "support_desc": "צור קשר עם צוות התמיכה שלנו",
+    "privacy": "מדיניות פרטיות",
+    "privacy_desc": "כיצד אנו מגנים על הנתונים שלך",
+    "terms": "תנאי השירות",
+    "terms_desc": "תנאים והגבלות"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Benvingut al moneder SSP",
+  "description": "Moneder de doble signatura per al món descentralitzat.",
+  "get_started": "Comença!",
+  "restore_with_seed": "Restaura amb la frase de llavor",
+  "watch_guide": "Ets nou a SSP? Mira la guia",
+  "help": {
+    "tooltip": "Ajuda i assistència",
+    "guide_desc": "Vídeos tutorials i guies",
+    "website": "Visita el lloc web",
+    "website_desc": "Més informació sobre el moneder SSP",
+    "support": "Obtén assistència",
+    "support_desc": "Contacta amb el nostre equip d'assistència",
+    "privacy": "Política de privadesa",
+    "privacy_desc": "Com protegim les teves dades",
+    "terms": "Condicions del servei",
+    "terms_desc": "Termes i condicions"
+  }
+}

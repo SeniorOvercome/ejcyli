@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Welkom bij SSP Wallet",
+  "description": "Wallet met dubbele handtekening voor de gedecentraliseerde wereld.",
+  "get_started": "Aan de slag!",
+  "restore_with_seed": "Herstellen met herstelzin",
+  "watch_guide": "Nieuw bij SSP? Bekijk de handleiding",
+  "help": {
+    "tooltip": "Hulp en support",
+    "guide_desc": "Videotutorials en handleidingen",
+    "website": "Website bezoeken",
+    "website_desc": "Meer informatie over SSP Wallet",
+    "support": "Support krijgen",
+    "support_desc": "Neem contact op met ons supportteam",
+    "privacy": "Privacybeleid",
+    "privacy_desc": "Hoe we je gegevens beschermen",
+    "terms": "Servicevoorwaarden",
+    "terms_desc": "Algemene voorwaarden"
+  }
+}

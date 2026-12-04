@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Dobrodošli u SSP Wallet",
+  "description": "Novčanik s dvostrukim potpisom za decentralizirani svijet.",
+  "get_started": "Započni!",
+  "restore_with_seed": "Obnovi pomoću seed fraze",
+  "watch_guide": "Novi ste u SSP-u? Pogledajte vodič",
+  "help": {
+    "tooltip": "Pomoć i podrška",
+    "guide_desc": "Video vodiči i upute",
+    "website": "Posjetite web-stranicu",
+    "website_desc": "Saznajte više o SSP Wallet",
+    "support": "Zatražite podršku",
+    "support_desc": "Obratite se našem timu za podršku",
+    "privacy": "Pravila privatnosti",
+    "privacy_desc": "Kako štitimo vaše podatke",
+    "terms": "Uvjeti korištenja",
+    "terms_desc": "Uvjeti i odredbe"
+  }
+}

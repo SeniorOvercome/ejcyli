@@ -1,0 +1,19 @@
+{
+  "welcome_to": "Tervetuloa SSP-lompakkoon",
+  "description": "Kaksinkertainen allekirjoituslompakko hajautetulle maailmalle.",
+  "get_started": "Aloita!",
+  "restore_with_seed": "Palauta siemenellä",
+  "watch_guide": "Uusi SSP:n käyttäjä? Katso opas",
+  "help": {
+    "tooltip": "Ohjeet ja tuki",
+    "guide_desc": "Video-opastukset ja oppaat",
+    "website": "Vieraile verkkosivustolla",
+    "website_desc": "Lue lisää SSP-lompakosta",
+    "support": "Hae tukea",
+    "support_desc": "Ota yhteyttä tukitiimiimme",
+    "privacy": "Tietosuojakäytäntö",
+    "privacy_desc": "Miten suojaamme tietojasi",
+    "terms": "Käyttöehdot",
+    "terms_desc": "Käyttöehdot ja sopimusehdot"
+  }
+}
